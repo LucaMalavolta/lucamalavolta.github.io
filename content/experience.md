@@ -11,7 +11,11 @@ sections:
     content:
       title: Academic Service
       text: |-
-        I am the [Deputy Coordinator of the PhD Programme in Astronomy](https://www.dfa.unipd.it/didattica/dottorati-di-ricerca/phd-in-astronomy/organization-and-phd-board/) for the 2026–27 academic year and have served on its Academic Board since 2020. I supervise research students and coordinate the appointment of degree examination committees for Astronomy and Astrophysics and Cosmology at the University of Padua.
+        ### Associate Professor of Astronomy and Astrophysics
+        I have been an associate professor in the Department of Physics and Astronomy “Galileo Galilei” at the University of Padua since February 2023. I study exoplanets and stellar variability using precision radial velocities and transit photometry. I coordinate three courses covering astronomy, astrophysics, and physics, and supervise research students. [Teaching](/teaching/)
+
+        ### Deputy Coordinator of the PhD Programme in Astronomy
+        I serve as Deputy Coordinator for the 2026–27 academic year and have been a member of the Academic Board since 2020. I also coordinate the appointment of degree examination committees for the bachelor's degree in Astronomy and the master's degree in Astrophysics and Cosmology. [PhD Board](https://www.dfa.unipd.it/didattica/dottorati-di-ricerca/phd-in-astronomy/organization-and-phd-board/)
     design:
       columns: '1'
   - block: markdown

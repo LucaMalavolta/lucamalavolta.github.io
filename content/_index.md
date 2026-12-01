@@ -9,6 +9,16 @@ sections:
   - block: resume-biography-3
     content:
       username: admin
+      education:
+        - area: Associate Professor
+          year: 2023
+          institution: University of Padua
+        - area: PhD in Astronomy
+          year: 2013
+          institution: University of Padua
+        - area: MSc in Astronomy
+          year: 2009
+          institution: University of Padua
       button:
         text: Download CV
         url: /uploads/luca-malavolta-cv-en.pdf
@@ -36,13 +46,14 @@ sections:
 
         **GAPS** (Global Architecture of Planetary Systems) is an Italian collaboration investigating why planetary systems develop such different architectures. At the Telescopio Nazionale Galileo, it uses HARPS-N and, through GIARPS, the near-infrared spectrograph GIANO-B. I led the programme on planets in open clusters in the original GAPS project. In GAPS-2, my work has included coordinating observations with the HARPS-N guaranteed-time team, selecting targets for young systems, and connecting the survey with TESS.
 
-        I develop **PyORBIT**, an open-source Python package for modelling light curves and radial-velocity data together, accounting for stellar activity when estimating planetary properties. [Explore the projects](/projects/).
+        I develop **PyORBIT**, an open-source Python package for modelling astrometric, photometric, and spectroscopic data together, accounting for stellar activity when estimating planetary properties. [Explore the projects](/projects/).
     design:
       columns: '1'
   - block: collection
     id: papers
     content:
       title: Featured Publications
+      count: 6
       archive:
         enable: true
         text: Full publication list
@@ -67,26 +78,39 @@ sections:
       css_class: teaching-courses
       view: article-grid
       columns: 3
-  - block: markdown
+  - block: news-list
     id: news
     content:
       title: News & Talks
-      text: |-
-        ### PyORBIT 12 beta
-        The first beta of PyORBIT 12 (12.0.0b0), my open-source package for modelling exoplanet orbits and stellar activity, is available in the [development branch](https://github.com/LucaMalavolta/PyORBIT/tree/development).
-
-        ### PLATO Exoplanet Science Programme · 16–18 September 2026
-        I co-authored two contributions to the Warwick meeting, a talk on separating stellar variability from the planetary signals of CoRoT-7 and a poster introducing simulated PLATO light curves. [Conference abstracts](https://warwick.ac.uk/fac/sci/physics/research/astro/research/meetings/platoesp2026/abstracts/)
-
-        ### Exoplanets 6 · 29 June–3 July 2026
-        Our poster in Porto explored how to pin down the densities of ultra-hot super-Earths observed with JWST. [Poster programme](https://www.iastro.pt/research/conferences/exoplanets6/PosterListExo6.pdf#page=3)
-
-        ### Francesco Lucchin PhD School · 28–29 May 2026
-        I led hands-on sessions in Nicolosi on using Monte Carlo methods to model exoplanet observations. [School programme](https://indico.ict.inaf.it/event/3330/timetable/?view=standard_numbered)
-
-        ### MORFEO and ANDES meeting · 13 May 2026
-        In Naples, I presented how the ANDES spectrograph on the Extremely Large Telescope could help confirm transiting exomoon candidates found by PLATO. [Meeting programme](https://indico.ict.inaf.it/event/3450/timetable/?view=standard_numbered)
-
-    design:
-      columns: '1'
+      items:
+        - title: PyORBIT 12 beta
+          image: PyORBIT_logo_transp1.png
+          image_page: /project/pyorbit
+          image_alt: PyORBIT logo
+          summary: >-
+            The first beta of PyORBIT 12 (12.0.0b0), my open-source package for modelling exoplanet orbits and stellar activity, is available in the [development branch](https://github.com/LucaMalavolta/PyORBIT/tree/development).
+        - title: PLATO Exoplanet Science Programme
+          date: 16–18 September 2026
+          image: media/news/plato.webp
+          image_alt: Poster for the 2026 PLATO Exoplanet Science Programme in Warwick
+          summary: >-
+            I co-authored two contributions to the Warwick meeting, a talk on separating stellar variability from the planetary signals of CoRoT-7 and a poster introducing simulated PLATO light curves. [Conference abstracts](https://warwick.ac.uk/fac/sci/physics/research/astro/research/meetings/platoesp2026/abstracts/)
+        - title: Exoplanets 6
+          date: 29 June–3 July 2026
+          image: media/news/exoplanets-6.webp
+          image_alt: Exoplanets 6 conference badge
+          summary: >-
+            Our poster in Porto explored how to pin down the densities of ultra-hot super-Earths observed with JWST. [Poster programme](https://www.iastro.pt/research/conferences/exoplanets6/PosterListExo6.pdf#page=3)
+        - title: Francesco Lucchin PhD School
+          date: 28–29 May 2026
+          image: media/news/lucchin.webp
+          image_alt: Poster for the spring 2026 Francesco Lucchin PhD School
+          summary: >-
+            I led hands-on sessions in Nicolosi on using Monte Carlo methods to model exoplanet observations. [School programme](https://indico.ict.inaf.it/event/3330/timetable/?view=standard_numbered)
+        - title: MORFEO and ANDES meeting
+          date: 13 May 2026
+          image: media/news/andes.webp
+          image_alt: Illustration of the Extremely Large Telescope from the meeting programme
+          summary: >-
+            In Naples, I presented how the ANDES spectrograph on the Extremely Large Telescope could help confirm transiting exomoon candidates found by PLATO. [Meeting programme](https://indico.ict.inaf.it/event/3450/timetable/?view=standard_numbered)
 ---
