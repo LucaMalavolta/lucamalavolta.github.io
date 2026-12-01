@@ -87,14 +87,6 @@ sections:
         ### MORFEO and ANDES meeting · 13 May 2026
         In Naples, I presented how the ANDES spectrograph on the Extremely Large Telescope could help confirm transiting exomoon candidates found by PLATO. [Meeting programme](https://indico.ict.inaf.it/event/3450/timetable/?view=standard_numbered)
 
-        ### Extremely Precise Radial Velocities 6 · 3 July 2025
-        In Porto, I presented the work of the PLATO Stellar Variability Working Group and co-organised a session on using radial velocities to weigh Earth analogues. [Workshop programme](https://www.iastro.pt/research/conferences/eprv6/EPRV6-Programme.pdf#page=14)
-
-        ### PLATO Exoplanet Science Programme · 24 June 2025
-        In an invited talk in Marseille, I discussed how stellar variability affects the search for and characterisation of Earth analogues. [Conference programme](https://plato-esp2025.sciencesconf.org/resource/page/id/10)
-
-        ### Exoplanets in Italy · 26 February 2025
-        In Rome, I presented the HARPS-N Collaboration’s progress towards measuring the properties of Earth analogues. [Conference programme](https://indico.ict.inaf.it/event/3040/timetable/?view=standard_numbered)
     design:
       columns: '1'
 ---

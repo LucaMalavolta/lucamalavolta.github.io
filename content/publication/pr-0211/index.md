@@ -55,6 +55,8 @@ publication_types: [article-journal]
 publication: "Astronomy & Astrophysics, 588, A118"
 summary: "We discovered a massive outer planet in the Praesepe cluster, establishing Pr 0211 as the first known multi-planet system in an open cluster."
 featured: true
+image:
+  caption: 'Radial-velocity fits for the inner planet (top) and the newly detected outer planet (bottom). [Figure 7, Malavolta et al. (2016)](https://doi.org/10.1051/0004-6361/201527933)'
 url_pdf: https://arxiv.org/pdf/1602.00009
 links:
   - name: Publisher

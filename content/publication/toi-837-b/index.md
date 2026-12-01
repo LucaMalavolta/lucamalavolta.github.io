@@ -16,6 +16,8 @@ publication_types: [article-journal]
 publication: "Astronomy & Astrophysics, 710, L38"
 summary: "ESPRESSO observations show that this 35-million-year-old, Saturn-sized planet orbits about 26° away from its host star’s equatorial plane."
 featured: true
+image:
+  caption: 'Orbital tilt versus system age, with TOI-837 b marked at about 26°. [Figure 2, Mantovan et al. (2026)](https://doi.org/10.1051/0004-6361/202660771)'
 url_pdf: https://arxiv.org/pdf/2606.12010
 links:
   - name: Publisher

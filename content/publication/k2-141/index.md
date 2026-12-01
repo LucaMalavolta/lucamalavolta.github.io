@@ -54,6 +54,8 @@ publication_types: [article-journal]
 publication: "The Astronomical Journal, 155(3), 107"
 summary: "K2 photometry and HARPS-N radial velocities reveal a rocky world with a 6.7-hour orbit and validate a likely Neptune-like companion."
 featured: true
+image:
+  caption: 'The K2 light curve shows the secondary eclipse of K2-141 b near orbital phase 0.5. [Figure 5, Malavolta et al. (2018)](https://doi.org/10.3847/1538-3881/aaa5b5)'
 url_pdf: https://arxiv.org/pdf/1801.03502
 links:
   - name: Publisher
