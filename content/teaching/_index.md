@@ -22,7 +22,6 @@ sections:
         folders:
           - teaching
     design:
-      css_class: teaching-courses
-      view: article-grid
+      view: teaching-grid
       columns: 3
 ---

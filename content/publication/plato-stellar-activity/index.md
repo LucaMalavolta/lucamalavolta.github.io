@@ -16,7 +16,7 @@ doi: "10.1051/0004-6361/202244067"
 publication_types: [article-journal]
 publication: "Astronomy & Astrophysics, 672, A144"
 summary: "Tests with simulated PLATO light curves show which filters best preserve planetary transits while removing stellar activity."
-featured: true
+featured: false
 image:
   caption: "Fraction of simulated planetary transits recovered around active stars, by planet size and filtering method. [Figure 9, Canocchi et al. (2023)](https://doi.org/10.1051/0004-6361/202244067)"
 url_pdf: https://arxiv.org/pdf/2302.02183

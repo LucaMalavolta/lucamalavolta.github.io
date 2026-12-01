@@ -2,6 +2,9 @@
 title: Astrophysics Laboratory 2
 summary: MSc in Astrophysics and Cosmology. A 6-ECTS laboratory on measuring the properties of exoplanets.
 date: 2026-12-01
+image:
+  alt: "Illustrated astronomy lab with a telescope and a view of Jupiter"
+  caption: "[Moodle cover, 2026–27](https://stem.elearning.unipd.it/course/info.php?id=16933&lang=en)"
 ---
 
 **SCP9086350** | MSc in Astrophysics and Cosmology | Second year, first semester | 6 ECTS | English

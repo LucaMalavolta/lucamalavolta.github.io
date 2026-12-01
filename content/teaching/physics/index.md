@@ -2,6 +2,9 @@
 title: Physics
 summary: BSc in Earth and Climate Dynamics. An 8-ECTS introduction to the physics that underpins geoscience.
 date: 2026-12-01
+image:
+  alt: "Illustrated physics classroom with an orbital model on screen"
+  caption: "[Moodle cover, 2025–26](https://stem.elearning.unipd.it/course/info.php?id=15300&lang=en)"
 ---
 
 **SCQ3102451** | BSc in Earth and Climate Dynamics | First year, second semester | 8 ECTS | English

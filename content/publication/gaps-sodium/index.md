@@ -27,7 +27,7 @@ doi: "10.1051/0004-6361/202451937"
 publication_types: [article-journal]
 publication: "Astronomy & Astrophysics, 693, A316"
 summary: "A uniform analysis of ten gas giants used high-resolution transit spectra to test sodium detections and their variability."
-featured: true
+featured: false
 image:
   caption: "Relative sodium-layer height compared with a quantity combining a planet’s equilibrium temperature and surface gravity. [Figure 7, Sicilia et al. (2025)](https://doi.org/10.1051/0004-6361/202451937)"
 url_pdf: https://arxiv.org/pdf/2412.04330

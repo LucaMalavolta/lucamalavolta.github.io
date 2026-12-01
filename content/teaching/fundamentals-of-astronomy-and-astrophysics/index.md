@@ -2,6 +2,9 @@
 title: Fundamentals of Astronomy and Astrophysics
 summary: BSc in Aerospace Engineering. A 6-ECTS introduction to astronomy and astrophysics for engineers.
 date: 2026-12-01
+image:
+  alt: "Illustrated classroom with planetary displays and astronomy visualisations"
+  caption: "[Moodle cover, 2026–27](https://stem.elearning.unipd.it/course/info.php?id=16407&lang=en)"
 ---
 
 **INQ1098062** | BSc in Aerospace Engineering | Second year, first semester | 6 ECTS | English
