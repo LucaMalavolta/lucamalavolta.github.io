@@ -1,23 +1,22 @@
 ---
-title: 'Projects'
-date: 2024-05-19
+title: Projects
 type: landing
 
 design:
-  # Section spacing
   spacing: '5rem'
 
-# Page sections
 sections:
   - block: collection
     content:
-      title: Selected Projects
-      text: I enjoy making things. Here are a selection of projects that I have worked on over the years.
+      title: Projects
+      sort_by: weight
+      sort_ascending: true
       filters:
         folders:
           - project
     design:
+      css_class: research-projects
       view: article-grid
       fill_image: false
-      columns: 3
+      columns: 2
 ---

@@ -1,35 +1,35 @@
 ---
-title: 'Experience'
-date: 2023-10-24
+title: Experience
 type: landing
 
 design:
   spacing: '5rem'
 
-# Note: `username` refers to the user's folder name in `content/authors/`
-
-# Page sections
 sections:
+  - block: markdown
+    id: academic-service
+    content:
+      title: Academic Service
+      text: |-
+        I am the [Deputy Coordinator of the PhD Programme in Astronomy](https://www.dfa.unipd.it/didattica/dottorati-di-ricerca/phd-in-astronomy/organization-and-phd-board/) for the 2026–27 academic year and have served on its Academic Board since 2020. I supervise research students and coordinate the appointment of degree examination committees for Astronomy and Astrophysics and Cosmology at the University of Padua.
+    design:
+      columns: '1'
   - block: resume-experience
     content:
       username: admin
     design:
-      # Hugo date format
       date_format: 'January 2006'
-      # Education or Experience section first?
       is_education_first: false
-  - block: resume-skills
+  - block: markdown
+    id: research-visits
     content:
-      title: Skills & Hobbies
-      username: admin
+      title: Research Visits
+      text: |-
+        I was a visiting researcher at the Harvard–Smithsonian Center for Astrophysics (2014 and 2016) and the Geneva Astronomical Observatory (2013). My graduate research included visits to Geneva (2011–12), the University of Texas at Austin (2011), and the Space Telescope Science Institute (2009).
     design:
-      show_skill_percentage: false
+      columns: '1'
   - block: resume-awards
     content:
-      title: Awards
-      username: admin
-  - block: resume-languages
-    content:
-      title: Languages
+      title: Selected Awards and Fellowships
       username: admin
 ---

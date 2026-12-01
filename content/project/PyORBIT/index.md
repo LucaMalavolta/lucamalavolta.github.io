@@ -1,13 +1,8 @@
 ---
 title: PyORBIT
-date: 2025-09-02
+summary: My open-source Python package for modelling exoplanet orbits and stellar activity with photometric and radial-velocity data.
 external_link: https://pyorbit.readthedocs.io/
-tags:
-  - Python
-  - exoplanets
-  - PyORBIT
+weight: 40
 ---
 
-A code for exoplanet orbital parameters and stellar activity
-
-<!--more-->
+[Documentation](https://pyorbit.readthedocs.io/) · [Source code](https://github.com/LucaMalavolta/PyORBIT)

@@ -1,0 +1,5 @@
+/* Course and project cards describe ongoing work. */
+.teaching-courses time,
+.research-projects time {
+  display: none;
+}
