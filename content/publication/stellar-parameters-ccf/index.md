@@ -11,7 +11,7 @@ doi: "10.1093/mnras/stx1100"
 publication_types: [article-journal]
 publication: "Monthly Notices of the Royal Astronomical Society, 469, 3965–3975"
 summary: "We developed and validated a way to estimate stellar temperature, surface gravity, and metallicity from cross-correlation functions."
-featured: true
+featured: false
 image:
   caption: "Differences in temperature, surface gravity, and metallicity between the cross-correlation and reference analyses, plotted against signal-to-noise ratio. [Figure 12, Malavolta et al. (2017)](https://doi.org/10.1093/mnras/stx1100)"
 url_pdf: https://arxiv.org/pdf/1705.02343

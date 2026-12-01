@@ -47,7 +47,7 @@ doi: "10.1093/mnras/staa3728"
 publication_types: [article-journal]
 publication: "Monthly Notices of the Royal Astronomical Society, 501, 4148–4166"
 summary: "TESS and HARPS-N revealed a low-density, ultra-short-period super-Earth and three mini-Neptunes around the old star TOI-561."
-featured: true
+featured: false
 image:
   caption: "Mass and radius measurements for the four TOI-561 planets alongside theoretical composition curves. [Figure 10, Lacedelli et al. (2021)](https://doi.org/10.1093/mnras/staa3728)"
 url_pdf: https://arxiv.org/pdf/2009.02332

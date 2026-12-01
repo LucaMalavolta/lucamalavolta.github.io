@@ -45,7 +45,7 @@ doi: "10.3847/1538-3881/aa6897"
 publication_types: [article-journal]
 publication: "The Astronomical Journal, 153, 224"
 summary: "Combining radial velocities and transit timing variations revealed Kepler-19 d, a Neptune-mass planet on a 63-day orbit."
-featured: true
+featured: false
 image:
   caption: "Radial-velocity models for Kepler-19 b, c, and d after separating the signals of the three planets. [Figure 7, Malavolta et al. (2017)](https://doi.org/10.3847/1538-3881/aa6897)"
 url_pdf: https://arxiv.org/pdf/1703.06885
