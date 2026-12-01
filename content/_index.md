@@ -10,8 +10,8 @@ sections:
     content:
       username: admin
       button:
-        text: Academic CV
-        url: /experience/
+        text: Download CV
+        url: /uploads/luca-malavolta-cv-en.pdf
     design:
       css_class: dark
       background:
