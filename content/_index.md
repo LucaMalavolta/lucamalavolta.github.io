@@ -82,12 +82,13 @@ sections:
     content:
       title: News & Talks
       items:
-        - title: PyORBIT 12 beta
+        - title: PyORBIT 12 released
+          date: 2 December 2026
           image: PyORBIT_logo_transp1.png
           image_page: /project/pyorbit
           image_alt: PyORBIT logo
           summary: >-
-            The first beta of PyORBIT 12 (12.0.0b0), my open-source package for modelling exoplanet orbits and stellar activity, is available in the [development branch](https://github.com/LucaMalavolta/PyORBIT/tree/development).
+            PyORBIT 12 adds support for Gaia DR4 along-scan astrometry, joint photodynamical modelling of transits and radial velocities with TRADES, and updated Rossiter–McLaughlin models that account for stellar activity. The release requires Python 3.14 or newer. [PyPI](https://pypi.org/project/pyorbit-package/12.0.0/) · [Documentation](https://pyorbit.readthedocs.io/)
         - title: PLATO Exoplanet Science Programme
           date: 16–18 September 2026
           image: media/news/plato.webp
