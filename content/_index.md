@@ -94,12 +94,6 @@ sections:
           image_alt: Poster for the 2026 PLATO Exoplanet Science Programme in Warwick
           summary: >-
             I co-authored two contributions to the Warwick meeting, a talk on separating stellar variability from the planetary signals of CoRoT-7 and a poster introducing simulated PLATO light curves. [Conference abstracts](https://warwick.ac.uk/fac/sci/physics/research/astro/research/meetings/platoesp2026/abstracts/)
-        - title: Exoplanets 6
-          date: 29 June–3 July 2026
-          image: media/news/exoplanets-6.webp
-          image_alt: Exoplanets 6 conference badge
-          summary: >-
-            Our poster in Porto explored how to pin down the densities of ultra-hot super-Earths observed with JWST. [Poster programme](https://www.iastro.pt/research/conferences/exoplanets6/PosterListExo6.pdf#page=3)
         - title: Francesco Lucchin PhD School
           date: 28–29 May 2026
           image: media/news/lucchin.webp
